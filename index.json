@@ -1,1 +1,5 @@
-{ "format": "dkit-registry", "version": 1, "setups": [] }
+{
+  "format": "dkit-registry",
+  "version": 1,
+  "setups": []
+}
